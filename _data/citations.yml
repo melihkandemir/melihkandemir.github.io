@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-11-27'
+  last_updated: '2026-12-25'
 papers:
   Jxm1UeYAAAAJ:-f6ydRqryjwC:
     citations: 11
@@ -22,12 +22,12 @@ papers:
     venue_citation: Advances in Neural Information Processing Systems, 2023
     year: '2023'
   Jxm1UeYAAAAJ:2osOgNQ5qMEC:
-    citations: 202
+    citations: 203
     title: Automatic segmentation of colon glands using object-graphs
     venue_citation: Medical image analysis 14 (1), 1-12, 2010
     year: '2010'
   Jxm1UeYAAAAJ:35N4QoGY0k4C:
-    citations: 3
+    citations: 4
     title: Estimation of Counterfactual Interventions under Uncertainties
     venue_citation: Asian Conference on Machine Learning, 2023
     year: '2023'
@@ -37,7 +37,7 @@ papers:
     venue_citation: 2017 8th International Conference on the Network of the Future (NOF), 73-78, 2017
     year: '2017'
   Jxm1UeYAAAAJ:3s1wT3WcHBgC:
-    citations: 5
+    citations: 6
     title: Deterministic uncertainty propagation for improved model-based offline reinforcement learning
     venue_citation: Advances in Neural Information Processing Systems 37, 70313-70348, 2024
     year: '2024'
@@ -52,7 +52,7 @@ papers:
     venue_citation: US Patent App. 17/231,757, 2021
     year: '2021'
   Jxm1UeYAAAAJ:4OULZ7Gr8RgC:
-    citations: 44
+    citations: 48
     title: 'In the picture: Medical imaging datasets, artifacts, and their living review'
     venue_citation: "Proceedings of the 2025 ACM conference on fairness, accountability, and \u2026, 2025"
     year: '2025'
@@ -82,12 +82,12 @@ papers:
     venue_citation: "International Joint Conference on Artificial Intelligence (IJCAI), arXiv \u2026, 2019"
     year: '2019'
   Jxm1UeYAAAAJ:9yKSN-GCB0IC:
-    citations: 21
+    citations: 22
     title: Contextual information access with augmented reality
     venue_citation: "2010 IEEE International Workshop on Machine Learning for Signal Processing \u2026, 2010"
     year: '2010'
   Jxm1UeYAAAAJ:BqipwSGYUEgC:
-    citations: 14
+    citations: 15
     title: 'PAC-Bayes bounds for bandit problems: A survey and experimental comparison'
     venue_citation: "IEEE Transactions on Pattern Analysis and Machine Intelligence 45 (12 \u2026, 2023"
     year: '2023'
@@ -97,12 +97,12 @@ papers:
     venue_citation: arXiv preprint arXiv:2507.23501, 2025
     year: '2025'
   Jxm1UeYAAAAJ:GnPB-g6toBAC:
-    citations: 12
+    citations: 13
     title: PAC-Bayesian soft actor-critic learning
     venue_citation: Advances in Approximate Bayesian Inference (AABI), 2024
     year: '2024'
   Jxm1UeYAAAAJ:HDshCWvjkbEC:
-    citations: 9
+    citations: 14
     title: Control and Monitoring of Physical System Based on Trained Bayesian Neural Network
     venue_citation: US Patent App. 16/831,174, 2020
     year: '2020'
@@ -192,7 +192,7 @@ papers:
     venue_citation: arXiv preprint arXiv:2610.19046, 2026
     year: '2026'
   Jxm1UeYAAAAJ:Se3iqnhoufwC:
-    citations: 165
+    citations: 166
     title: 'Computer-aided diagnosis from weak supervision: A benchmarking study'
     venue_citation: Computerized medical imaging and graphics 42, 44-50, 2015
     year: '2015'
@@ -267,7 +267,7 @@ papers:
     venue_citation: Helsinki University of Technology, 2009
     year: '2009'
   Jxm1UeYAAAAJ:ZHo1McVdvXMC:
-    citations: 4
+    citations: 5
     title: Improving Actor-Critic Training with Steerable Action-Value Approximation Errors
     venue_citation: European Conference on Artificial Intelligence (ECAI), 2025
     year: '2025'
@@ -277,7 +277,7 @@ papers:
     venue_citation: 'NeurIPS Bayesian Deep Learning Workshop, arXiv: 1912.00796, 2019'
     year: '2019'
   Jxm1UeYAAAAJ:Zph67rFs4hoC:
-    citations: 2746
+    citations: 2912
     title: Evidential Deep Learning to Quantify Classification Uncertainty
     venue_citation: Advances in Neural Information Processing Systems (NeurIPS), 3179-3189, 2018
     year: '2018'
@@ -292,7 +292,7 @@ papers:
     venue_citation: Pattern Recognition 42 (6), 1104-1112, 2009
     year: '2009'
   Jxm1UeYAAAAJ:_xSYboBqXhAC:
-    citations: 8
+    citations: 9
     title: Bridging the Performance Gap Between Target-Free and Target-Based Reinforcement Learning
     venue_citation: ICLR, 2026
     year: '2026'
@@ -322,7 +322,7 @@ papers:
     venue_citation: US Patent App. 17/346,858, 2022
     year: '2022'
   Jxm1UeYAAAAJ:bFI3QPDXJZMC:
-    citations: 2
+    citations: 3
     title: Distributional Active Inference
     venue_citation: International Conference on Machine Learning (ICML), 2026
     year: '2026'
@@ -342,7 +342,7 @@ papers:
     venue_citation: arXiv preprint arXiv:2609.33407, 2026
     year: '2026'
   Jxm1UeYAAAAJ:e5wmG9Sq2KIC:
-    citations: 1
+    citations: 2
     title: Method and device for processing sensor data
     venue_citation: US Patent App. 17/086,057, 2021
     year: '2021'
@@ -352,7 +352,7 @@ papers:
     venue_citation: Bilkent University, 2008
     year: '2008'
   Jxm1UeYAAAAJ:fPk4N6BV_jEC:
-    citations: 7
+    citations: 8
     title: Overcoming Non-stationary Dynamics with Evidential Proximal Policy Optimization
     venue_citation: 'Transactions on Machine Learning Research, arXiv: 2503.01468, 2025'
     year: '2025'
@@ -372,7 +372,7 @@ papers:
     venue_citation: US Patent App. 17/646,197, 2022
     year: '2022'
   Jxm1UeYAAAAJ:hqOjcs7Dif8C:
-    citations: 151
+    citations: 152
     title: An augmented reality interface to contextual information
     venue_citation: Virtual reality 15 (2), 161-173, 2011
     year: '2011'
@@ -402,7 +402,7 @@ papers:
     venue_citation: International Conference on Uncertainty in Artificial Intelligence (UAI), 2026
     year: '2026'
   Jxm1UeYAAAAJ:ldfaerwXgEUC:
-    citations: 30
+    citations: 32
     title: 'EdVAE: Mitigating codebook collapse with evidential discrete variational autoencoders'
     venue_citation: Pattern Recognition 156, 110792, 2024
     year: '2024'
@@ -422,7 +422,7 @@ papers:
     venue_citation: Transactions on Machine Learning Research, 2023
     year: '2023'
   Jxm1UeYAAAAJ:pqnbT2bcN3wC:
-    citations: 7
+    citations: 8
     title: Deep Exploration with PAC Bayes
     venue_citation: European Conference on Artificial Intelligence (ECAI), 2025
     year: '2025'
@@ -451,8 +451,13 @@ papers:
     title: Instance Label Prediction by Dirichlet Process Multiple Instance Learning.
     venue_citation: UAI, 380-389, 2014
     year: '2014'
+  Jxm1UeYAAAAJ:uWQEDVKXjbEC:
+    citations: 0
+    title: Reinforcement Learning Theory
+    venue_citation: ''
+    year: Unknown Year
   Jxm1UeYAAAAJ:u_35RYKgDlwC:
-    citations: 7
+    citations: 8
     title: Disentanglement with Factor Quantized Variational Autoencoders
     venue_citation: Neurocomputing, 2024
     year: '2024'
