@@ -17,7 +17,12 @@ jobs:
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.2.2"
+          # Minor-version range: resolves to the newest 3.3.x preinstalled on
+          # the runner (3.3.8 on ubuntu-24.04, 3.3.12 on ubuntu-26.04), same
+          # as the Deploy site build. A hard patch pin (e.g. 3.2.2) breaks on
+          # ubuntu-26.04, where only the latest patch of each series is
+          # published and the job dies at "Setup Ruby".
+          ruby-version: "3.3"
           bundler-cache: true
       - name: Update _config.yml ⚙️
         uses: fjogeleit/yaml-update-action@main
