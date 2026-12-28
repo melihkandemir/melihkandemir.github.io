@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-25'
+  last_updated: '2026-12-28'
 papers:
   Jxm1UeYAAAAJ:-f6ydRqryjwC:
     citations: 11
@@ -17,7 +17,7 @@ papers:
     venue_citation: ''
     year: Unknown Year
   Jxm1UeYAAAAJ:2P1L_qKh6hAC:
-    citations: 18
+    citations: 20
     title: Improved Algorithms for Stochastic Linear Bandits Using Tail Bounds for Martingale Mixtures
     venue_citation: Advances in Neural Information Processing Systems, 2023
     year: '2023'
@@ -82,7 +82,7 @@ papers:
     venue_citation: "International Joint Conference on Artificial Intelligence (IJCAI), arXiv \u2026, 2019"
     year: '2019'
   Jxm1UeYAAAAJ:9yKSN-GCB0IC:
-    citations: 22
+    citations: 23
     title: Contextual information access with augmented reality
     venue_citation: "2010 IEEE International Workshop on Machine Learning for Signal Processing \u2026, 2010"
     year: '2010'
@@ -277,7 +277,7 @@ papers:
     venue_citation: 'NeurIPS Bayesian Deep Learning Workshop, arXiv: 1912.00796, 2019'
     year: '2019'
   Jxm1UeYAAAAJ:Zph67rFs4hoC:
-    citations: 2912
+    citations: 2945
     title: Evidential Deep Learning to Quantify Classification Uncertainty
     venue_citation: Advances in Neural Information Processing Systems (NeurIPS), 3179-3189, 2018
     year: '2018'
@@ -292,7 +292,7 @@ papers:
     venue_citation: Pattern Recognition 42 (6), 1104-1112, 2009
     year: '2009'
   Jxm1UeYAAAAJ:_xSYboBqXhAC:
-    citations: 9
+    citations: 10
     title: Bridging the Performance Gap Between Target-Free and Target-Based Reinforcement Learning
     venue_citation: ICLR, 2026
     year: '2026'
