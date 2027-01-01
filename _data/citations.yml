@@ -1,5 +1,5 @@
 metadata:
-  last_updated: '2026-12-28'
+  last_updated: '2027-01-01'
 papers:
   Jxm1UeYAAAAJ:-f6ydRqryjwC:
     citations: 11
@@ -277,7 +277,7 @@ papers:
     venue_citation: 'NeurIPS Bayesian Deep Learning Workshop, arXiv: 1912.00796, 2019'
     year: '2019'
   Jxm1UeYAAAAJ:Zph67rFs4hoC:
-    citations: 2945
+    citations: 2947
     title: Evidential Deep Learning to Quantify Classification Uncertainty
     venue_citation: Advances in Neural Information Processing Systems (NeurIPS), 3179-3189, 2018
     year: '2018'
@@ -414,7 +414,7 @@ papers:
   Jxm1UeYAAAAJ:nb7KW1ujOQ8C:
     citations: 0
     title: "A physics-constrained framework for fatigue data augmentation of post-weld treated joints: censored S\u2013N estimation with an exploratory generative component"
-    venue_citation: Journal of Intelligent Manufacturing, 1-36, 2026
+    venue_citation: Journal of Intelligent Manufacturing, 2026
     year: '2026'
   Jxm1UeYAAAAJ:ns9cj8rnVeAC:
     citations: 13
